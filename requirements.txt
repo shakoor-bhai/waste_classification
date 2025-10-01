@@ -1,0 +1,10 @@
+torch
+torchvision
+torchaudio
+opencv-contrib-python
+matplotlib
+seaborn
+pandas
+scikit-learn
+tqdm
+jupyterlab
